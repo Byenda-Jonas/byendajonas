@@ -1,0 +1,128 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Accueil | Byendajonas@{% endblock %}
+
+{% block content %}
+
+<!-- Accueil -->
+<section id="accueil" class="text-center mt-5" data-aos="fade-up">
+    <h1>Bienvenue sur Byendajonas@</h1>
+    <p class="lead">Site personnel professionnel.</p>
+    <a href="#apropos" class="btn btn-primary btn-lg mt-3" data-aos="zoom-in" data-aos-delay="200">À propos</a>
+</section>
+
+<!-- À propos -->
+<section id="apropos" class="mt-5 text-center" data-aos="fade-right">
+    <h2 class="mb-4">À propos de moi</h2>
+    <img src="{% static 'images/monprofil.JPG' %}" alt="Photo de profil" class="rounded-circle mb-3" width="150" height="150">
+    <p>Je suis Jonas, développeur passionné par Django et la création de sites web professionnels et modernes. Mon objectif est de construire des projets élégants et fonctionnels.</p>
+</section>
+
+<!-- Projets -->
+<section id="projets" class="mt-5" data-aos="fade-up">
+    <h2 class="text-center mb-4">Mes projets</h2>
+    <div class="row text-center">
+        <!-- Projet 1 -->
+        <div class="col-md-4 mb-3" data-aos="zoom-in" data-aos-delay="100">
+            <div class="p-3 border rounded shadow-sm">
+                <h5>Projet 1</h5>
+                <p>Description du projet 1</p>
+                <a href="#" class="btn btn-outline-primary mt-2" data-bs-toggle="modal" data-bs-target="#projet1Modal">Voir plus</a>
+            </div>
+        </div>
+        <!-- Projet 2 -->
+        <div class="col-md-4 mb-3" data-aos="zoom-in" data-aos-delay="200">
+            <div class="p-3 border rounded shadow-sm">
+                <h5>Projet 2</h5>
+                <p>Description du projet 2</p>
+                <a href="#" class="btn btn-outline-primary mt-2" data-bs-toggle="modal" data-bs-target="#projet2Modal">Voir plus</a>
+            </div>
+        </div>
+        <!-- Projet 3 -->
+        <div class="col-md-4 mb-3" data-aos="zoom-in" data-aos-delay="300">
+            <div class="p-3 border rounded shadow-sm">
+                <h5>Projet 3</h5>
+                <p>Description du projet 3</p>
+                <a href="#" class="btn btn-outline-primary mt-2" data-bs-toggle="modal" data-bs-target="#projet3Modal">Voir plus</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modals pour les projets -->
+<!-- Projet 1 Modal -->
+<div class="modal fade" id="projet1Modal" tabindex="-1" aria-labelledby="projet1ModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="projet1ModalLabel">Projet 1</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+      <div class="modal-body">
+        Détails complets du projet 1 : fonctionnalités, technologies utilisées, et autres infos.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Projet 2 Modal -->
+<div class="modal fade" id="projet2Modal" tabindex="-1" aria-labelledby="projet2ModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="projet2ModalLabel">Projet 2</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+      <div class="modal-body">
+        Détails complets du projet 2 : fonctionnalités, technologies utilisées, et autres infos.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Projet 3 Modal -->
+<div class="modal fade" id="projet3Modal" tabindex="-1" aria-labelledby="projet3ModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="projet3ModalLabel">Projet 3</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+      <div class="modal-body">
+        Détails complets du projet 3 : fonctionnalités, technologies utilisées, et autres infos.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Contact -->
+<section id="contact" class="mt-5" data-aos="fade-up">
+    <h2 class="text-center mb-4">Contact</h2>
+    <form class="mx-auto" style="max-width:500px;">
+        <div class="mb-3">
+            <label for="nom" class="form-label">Nom</label>
+            <input type="text" class="form-control" id="nom" placeholder="Votre nom">
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Votre email">
+        </div>
+        <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="Votre message"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Envoyer</button>
+    </form>
+</section>
+
+{% endblock %}

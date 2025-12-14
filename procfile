@@ -1,0 +1,1 @@
+web: gunicorn byendajonas_site.wsgi
